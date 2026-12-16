@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>عقول وألعاب</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-hover: #273549;
+      --gold: #f59e0b;
+      --gold-soft: rgba(245, 158, 11, 0.15);
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.15);
+      --rose: #f43f5e;
+      --sky: #38bdf8;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.16);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 78px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), #d97706);
+      display: grid; place-items: center; font-size: 20px;
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+    }
+    .brand h1 { margin: 0; font-size: 18px; font-weight: 800; }
+    .brand span { font-size: 11px; color: var(--gold); display: block; }
+    .stats-bar { display: flex; align-items: center; gap: 8px; }
+    .pill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .pill.gold { color: var(--gold); border-color: rgba(245, 158, 11, 0.35); }
+    .icon-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      display: grid; place-items: center;
+      cursor: pointer; font-size: 15px;
+    }
+    main {
+      flex: 1;
+      max-width: 600px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    .section { display: none; animation: fadeIn 0.25s ease; }
+    .section.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+    .hero-banner {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .hero-banner h2 { margin: 0 0 4px; font-size: 17px; color: var(--gold); }
+    .hero-banner p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .game-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px 14px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.15s, border-color 0.2s;
+    }
+    .game-card:active { transform: scale(0.97); }
+    .game-card:hover { border-color: var(--gold); }
+    .game-emoji {
+      width: 52px; height: 52px; margin: 0 auto 10px;
+      border-radius: 14px; display: grid; place-items: center;
+      font-size: 26px; background: var(--gold-soft);
+    }
+    .game-card h3 { margin: 0 0 4px; font-size: 15px; }
+    .game-card p { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.4; }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+    }
+    .panel-header {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border);
+    }
+    .back-btn {
+      background: rgba(148, 163, 184, 0.12);
+      border: none; color: var(--text);
+      padding: 6px 12px; border-radius: 10px;
+      font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .cat-chips {
+      display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 10px;
+    }
+    .chip {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 6px 12px; border-radius: 999px;
+      font-size: 12px; font-weight: 700; white-space: nowrap; cursor: pointer;
+    }
+    .chip.active { background: var(--gold); color: #0f172a; border-color: var(--gold); }
+
+    .timer-bar {
+      height: 6px; background: var(--bg); border-radius: 99px; overflow: hidden; margin-bottom: 14px;
+    }
+    .timer-fill {
+      height: 100%; width: 100%; background: var(--emerald); transition: width 0.25s linear, background 0.3s;
+    }
+    .question-box {
+      font-size: 17px; font-weight: 700; line-height: 1.6;
+      margin-bottom: 16px; text-align: center;
+    }
+    .options-list { display: flex; flex-direction: column; gap: 10px; }
+    .opt-btn {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 13px 14px; border-radius: 12px;
+      font-size: 14px; font-weight: 600; text-align: right;
+      cursor: pointer; transition: 0.15s;
+    }
+    .opt-btn.correct { background: var(--emerald-soft); border-color: var(--emerald); color: #6ee7b7; }
+    .opt-btn.wrong { background: rgba(244, 63, 94, 0.18); border-color: var(--rose); color: #fda4af; }
+
+    .primary-btn {
+      width: 100%; margin-top: 14px;
+      background: linear-gradient(135deg, var(--gold), #d97706);
+      color: #0f172a; border: none; border-radius: 12px;
+      padding: 12px; font-size: 15px; font-weight: 800; cursor: pointer;
+    }
+    .secondary-btn {
+      background: var(--bg); color: var(--sky);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 10px; padding: 8px 12px;
+      font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+
+    /* Memory Grid */
+    .memory-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px;
+    }
+    .mem-card {
+      aspect-ratio: 1; background: var(--bg);
+      border: 1px solid var(--border); border-radius: 12px;
+      display: grid; place-items: center; font-size: 24px;
+      cursor: pointer; user-select: none; transition: 0.2s;
+    }
+    .mem-card.flipped, .mem-card.matched {
+      background: var(--card-hover); border-color: var(--gold);
+    }
+    .mem-card.matched { border-color: var(--emerald); background: var(--emerald-soft); }
+
+    /* Color Speed Game */
+    .stroop-word {
+      font-size: 36px; font-weight: 900; text-align: center;
+      padding: 24px 10px; background: var(--bg); border-radius: 14px; margin: 12px 0;
+    }
+    .color-btns { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+
+    /* Facts */
+    .fact-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 15px; margin-bottom: 12px;
+    }
+    .fact-tag {
+      display: inline-block; font-size: 11px; font-weight: 700;
+      padding: 3px 9px; border-radius: 999px;
+      background: var(--emerald-soft); color: var(--emerald); margin-bottom: 8px;
+    }
+    .fact-text { margin: 0 0 12px; font-size: 14px; line-height: 1.65; }
+    .fact-actions { display: flex; gap: 8px; }
+
+    /* Achievements */
+    .progress-wrap {
+      background: var(--bg); height: 10px; border-radius: 99px; overflow: hidden; margin: 10px 0 6px;
+    }
+    .progress-bar { height: 100%; background: linear-gradient(90deg, var(--emerald), var(--gold)); width: 0%; transition: width 0.3s; }
+    .badge-item {
+      display: flex; align-items: center; gap: 12px;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 12px; margin-bottom: 10px;
+      opacity: 0.5;
+    }
+    .badge-item.unlocked { opacity: 1; border-color: rgba(16, 185, 129, 0.45); }
+    .badge-icon { font-size: 26px; width: 44px; height: 44px; border-radius: 12px; background: var(--bg); display: grid; place-items: center; }
+
+    nav.bottom-nav {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 30;
+      background: rgba(15, 23, 42, 0.96); backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      display: flex; justify-content: space-around; padding: 8px 6px 12px;
+    }
+    .nav-btn {
+      background: none; border: none; color: var(--muted);
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      font-size: 11px; font-weight: 700; cursor: pointer; padding: 4px 14px;
+    }
+    .nav-btn.active { color: var(--gold); }
+    .nav-btn span.ico { font-size: 20px; }
+    .toast {
+      position: fixed; top: 72px; left: 50%; transform: translateX(-50%);
+      background: var(--emerald); color: #0f172a; font-weight: 800; font-size: 13px;
+      padding: 8px 16px; border-radius: 999px; z-index: 50; display: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="brand-icon">🧠</div>
+      <div>
+        <h1>عقول وألعاب</h1>
+        <span id="rankLabel">مستكشف مبتدئ • مستوى 1</span>
+      </div>
+    </div>
+    <div class="stats-bar">
+      <div class="pill gold">⭐ <span id="pointsDisplay">0</span></div>
+      <button class="icon-btn" id="soundToggle" title="الصوت">🔊</button>
+    </div>
+  </header>
+
+  <div class="toast" id="toast"></div>
+
+  <main>
+    <!-- TAB 1: GAMES -->
+    <section id="tab-games" class="section active">
+      <div id="gamesHub">
+        <div class="hero-banner">
+          <div>
+            <h2>تحدَّ عقلك واستمتع!</h2>
+            <p>اختر لعبتك المفضلة واجمع النقاط لترقية مستواك وفتح الأوسمة الذهبية.</p>
+          </div>
+          <div style="font-size:34px;">🏆</div>
+        </div>
+        <div class="games-grid">
+          <div class="game-card" onclick="openGame('quiz')">
+            <div class="game-emoji">❓</div>
+            <h3>تحدي المعلومات</h3>
+            <p>أسئلة متنوعة مع مؤقت 15 ثانية ومكافأة التتابع</p>
+          </div>
+          <div class="game-card" onclick="openGame('riddles')">
+            <div class="game-emoji">💡</div>
+            <h3>ألغاز وذكاء</h3>
+            <p>ألغاز عربية شيّقة مع نظام تلميحات ذكي</p>
+          </div>
+          <div class="game-card" onclick="openGame('memory')">
+            <div class="game-emoji">🃏</div>
+            <h3>اختبار الذاكرة</h3>
+            <p>طابق البطاقات المتشابهة بأقل عدد محاولات</p>
+          </div>
+          <div class="game-card" onclick="openGame('stroop')">
+            <div class="game-emoji">⚡</div>
+            <h3>سرعة البديهة</h3>
+            <p>حدّد لون الكلمة الحقيقي قبل انتهاء 30 ثانية</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- GAME 1: QUIZ -->
+      <div id="game-quiz" class="panel" style="display:none;">
+        <div class="panel-header">
+          <button class="back-btn" onclick="closeGames()">→ رجوع</button>
+          <strong>تحدي المعلومات</strong>
+          <span class="pill gold">🔥 <span id="quizStreak">0</span></span>
+        </div>
+        <div class="cat-chips" id="quizCats"></div>
+        <div class="timer-bar"><div class="timer-fill" id="quizTimerBar"></div></div>
+        <div class="question-box" id="quizQuestion"></div>
+        <div class="options-list" id="quizOptions"></div>
+        <button class="primary-btn" id="quizNextBtn" style="display:none;" onclick="nextQuizQuestion()">السؤال التالي</button>
+      </div>
+
+      <!-- GAME 2: RIDDLES -->
+      <div id="game-riddles" class="panel" style="display:none;">
+        <div class="panel-header">
+          <button class="back-btn" onclick="closeGames()">→ رجوع</button>
+          <strong>ألغاز وذكاء</strong>
+          <button class="secondary-btn" onclick="showRiddleHint()">💡 تلميح</button>
+        </div>
+        <div class="question-box" id="riddleText"></div>
+        <p id="riddleHintBox" style="display:none; color:var(--sky); font-size:13px; text-align:center; background:var(--bg); padding:10px; border-radius:10px;"></p>
+        <div class="options-list" id="riddleOptions"></div>
+        <button class="primary-btn" id="riddleNextBtn" style="display:none;" onclick="nextRiddle()">اللغز التالي</button>
+      </div>
+
+      <!-- GAME 3: MEMORY -->
+      <div id="game-memory" class="panel" style="display:none;">
+        <div class="panel-header">
+          <button class="back-btn" onclick="closeGames()">→ رجوع</button>
+          <strong>اختبار الذاكرة</strong>
+          <span class="pill">محاولات: <span id="memMoves">0</span></span>
+        </div>
+        <div class="memory-grid" id="memoryGrid"></div>
+        <button class="primary-btn" onclick="initMemory()">إعادة اللعب 🔄</button>
+      </div>
+
+      <!-- GAME 4: STROOP SPEED -->
+      <div id="game-stroop" class="panel" style="display:none;">
+        <div class="panel-header">
+          <button class="back-btn" onclick="closeGames()">→ رجوع</button>
+          <strong>سرعة البديهة (<span id="stroopTime">30</span>ث)</strong>
+          <span class="pill gold">+<span id="stroopScore">0</span></span>
+        </div>
+        <p style="text-align:center; color:var(--muted); font-size:13px; margin:0;">اختر <strong>لون الخط</strong> وليس الكلمة المكتوبة!</p>
+        <div class="stroop-word" id="stroopWord">أحمر</div>
+        <div class="color-btns" id="stroopBtns"></div>
+        <button class="primary-btn" id="stroopRestart" style="display:none;" onclick="startStroop()">جولة جديدة ⚡</button>
+      </div>
+    </section>
+
+    <!-- TAB 2: DID YOU KNOW -->
+    <section id="tab-facts" class="section">
+      <div class="cat-chips" id="factCats"></div>
+      <div id="factsList"></div>
+    </section>
+
+    <!-- TAB 3: ACHIEVEMENTS -->
+    <section id="tab-profile" class="section">
+      <div class="panel" style="margin-bottom:14px;">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <div>
+            <h3 style="margin:0 0 4px;" id="profileRank">مستكشف مبتدئ</h3>
+            <span style="font-size:12px; color:var(--muted);" id="nextLevelHint">اجمع 100 نقطة للمستوى التالي</span>
+          </div>
+          <div style="font-size:32px;">🎖️</div>
+        </div>
+        <div class="progress-wrap"><div class="progress-bar" id="levelProgress"></div></div>
+        <div style="display:flex; justify-content:space-between; font-size:12px; color:var(--muted); margin-top:10px;">
+          <span>إجابات صحيحة: <strong id="statCorrect" style="color:var(--text);">0</strong></span>
+          <span>ألعاب مكتملة: <strong id="statGames" style="color:var(--text);">0</strong></span>
+          <span>المفضلة: <strong id="statFavs" style="color:var(--text);">0</strong></span>
+        </div>
+      </div>
+      <h3 style="font-size:15px; margin:0 0 10px;">الأوسمة والإنجازات</h3>
+      <div id="badgesList"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" onclick="switchTab('games', this)"><span class="ico">🎮</span>الألعاب</button>
+    <button class="nav-btn" onclick="switchTab('facts', this)"><span class="ico">📚</span>هل تعلم؟</button>
+    <button class="nav-btn" onclick="switchTab('profile', this)"><span class="ico">🏆</span>إنجازاتي</button>
+  </nav>
+
+  <script>
+    // State & Persistence
+    const state = JSON.parse(localStorage.getItem('oqool_state') || 'null') || {
+      points: 0,
+      correctCount: 0,
+      gamesPlayed: 0,
+      favFacts: [],
+      sound: true
+    };
+    function saveState() {
+      localStorage.setItem('oqool_state', JSON.stringify(state));
+      updateHeader();
+    }
+
+    // Simple Web Audio Synth
+    let audioCtx = null;
+    function beep(freq, type = 'sine', dur = 0.12) {
+      if (!state.sound) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.value = freq;
+        gain.gain.setValueAtTime(0.12, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(); osc.stop(audioCtx.currentTime + dur);
+      } catch (e) {}
+    }
+
+    document.getElementById('soundToggle').onclick = () => {
+      state.sound = !state.sound;
+      document.getElementById('soundToggle').textContent = state.sound ? '🔊' : '🔇';
+      saveState();
+    };
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      setTimeout(() => { t.style.display = 'none'; }, 1800);
+    }
+
+    function getRank(pts) {
+      if (pts >= 1000) return { title: 'أسطورة المعرفة', lvl: 5 };
+      if (pts >= 500) return { title: 'عبقري الألغاز', lvl: 4 };
+      if (pts >= 250) return { title: 'مفكر متميز', lvl: 3 };
+      if (pts >= 100) return { title: 'باحث طموح', lvl: 2 };
+      return { title: 'مستكشف مبتدئ', lvl: 1 };
+    }
+
+    function updateHeader() {
+      document.getElementById('pointsDisplay').textContent = state.points;
+      const r = getRank(state.points);
+      document.getElementById('rankLabel').textContent = `${r.title} • مستوى ${r.lvl}`;
+      document.getElementById('soundToggle').textContent = state.sound ? '🔊' : '🔇';
+    }
+
+    // Navigation
+    function switchTab(tab, btn) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.getElementById('tab-' + tab).classList.add('active');
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      if (tab === 'facts') renderFacts();
+      if (tab === 'profile') renderProfile();
+    }
+
+    function closeGames() {
+      clearInterval(quizTimer);
+      clearInterval(stroopTimer);
+      ['quiz', 'riddles', 'memory', 'stroop'].forEach(g => {
+        document.getElementById('game-' + g).style.display = 'none';
+      });
+      document.getElementById('gamesHub').style.display = 'block';
+    }
+
+    function openGame(name) {
+      document.getElementById('gamesHub').style.display = 'none';
+      document.getElementById('game-' + name).style.display = 'block';
+      if (name === 'quiz') initQuiz();
+      if (name === 'riddles') initRiddles();
+      if (name === 'memory') initMemory();
+      if (name === 'stroop') startStroop();
+    }
+
+    // 1. TRIVIA QUIZ DATA & LOGIC
+    const quizData = [
+      { cat: 'علوم', q: 'ما هو الكوكب الأقرب إلى الشمس؟', opts: ['عطارد', 'الزهرة', 'المريخ', 'المشتري'], a: 0 },
+      { cat: 'علوم', q: 'ما هو الغاز الأكثر وفرة في الغلاف الجوي للأرض؟', opts: ['الأكسجين', 'النيتروجين', 'ثاني أكسيد الكربون', 'الهيدروجين'], a: 1 },
+      { cat: 'علوم', q: 'كم عدد قلوب الأخطبوط؟', opts: ['قلب واحد', 'قلبان', 'ثلاثة قلوب', 'أربعة قلوب'], a: 2 },
+      { cat: 'علوم', q: 'ما هو أسرع حيوان بري في العالم؟', opts: ['الأسد', 'الفهد الصياد', 'الغزال', 'النمر'], a: 1 },
+      { cat: 'جغرافيا', q: 'ما هي أكبر قارة في العالم من حيث المساحة؟', opts: ['أفريقيا', 'أوروبا', 'آسيا', 'أمريكا الشمالية'], a: 2 },
+      { cat: 'جغرافيا', q: 'ما هو أطول نهر في العالم؟', opts: ['الأمازون', 'النيل', 'اليانغتسي', 'المسيسيبي'], a: 1 },
+      { cat: 'جغرافيا', q: 'في أي دولة تقع مدينة مراكش؟', opts: ['تونس', 'الجزائر', 'المغرب', 'مصر'], a: 2 },
+      { cat: 'جغرافيا', q: 'ما هي عاصمة فنلندا؟', opts: ['ستوكهولم', 'أوسلو', 'هلسنكي', 'كوبنهاغن'], a: 2 },
+      { cat: 'ثقافة', q: 'كم عدد حروف اللغة العربية؟', opts: ['26 حرفاً', '28 حرفاً', '29 حرفاً', '30 حرفاً'], a: 1 },
+      { cat: 'ثقافة', q: 'من هو مؤسس علم الجبر؟', opts: ['ابن سينا', 'الخوارزمي', 'ابن الهيثم', 'الرازي'], a: 1 },
+      { cat: 'ثقافة', q: 'ما هو المعدن السائل في درجة حرارة الغرفة؟', opts: ['الزئبق', 'الرصاص', 'القصدير', 'الألومنيوم'], a: 0 },
+      { cat: 'رياضة', q: 'كم عدد لاعبي فريق كرة القدم الأساسيين داخل الملعب؟', opts: ['9 لاعبين', '10 لاعبين', '11 لاعباً', '12 لاعباً'], a: 2 },
+      { cat: 'رياضة', q: 'كم مدة شوط المباراة الواحد في كرة القدم؟', opts: ['35 دقيقة', '40 دقيقة', '45 دقيقة', '50 دقيقة'], a: 2 },
+      { cat: 'رياضة', q: 'أين أقيمت أول دورة ألعاب أولمبية حديثة عام 1896؟', opts: ['باريس', 'لندن', 'أثينا', 'روما'], a: 2 }
+    ];
+
+    let selectedQuizCat = 'الكل';
+    let quizPool = [];
+    let quizIdx = 0;
+    let quizStreak = 0;
+    let quizTimer = null;
+    let quizTimeLeft = 15;
+
+    function initQuiz() {
+      const cats = ['الكل', 'علوم', 'جغرافيا', 'ثقافة', 'رياضة'];
+      const wrap = document.getElementById('quizCats');
+      wrap.innerHTML = cats.map(c =>
+        `<button class="chip ${c === selectedQuizCat ? 'active' : ''}" onclick="setQuizCat('${c}')">${c}</button>`
+      ).join('');
+      quizPool = (selectedQuizCat === 'الكل' ? [...quizData] : quizData.filter(q => q.cat === selectedQuizCat))
+        .sort(() => Math.random() - 0.5);
+      quizIdx = 0;
+      renderQuizQuestion();
+    }
+
+    function setQuizCat(c) {
+      selectedQuizCat = c;
+      initQuiz();
+    }
+
+    function renderQuizQuestion() {
+      clearInterval(quizTimer);
+      if (quizIdx >= quizPool.length) {
+        quizIdx = 0;
+        quizPool.sort(() => Math.random() - 0.5);
+      }
+      const item = quizPool[quizIdx];
+      document.getElementById('quizQuestion').textContent = item.q;
+      document.getElementById('quizNextBtn').style.display = 'none';
+      const optsWrap = document.getElementById('quizOptions');
+      optsWrap.innerHTML = item.opts.map((o, i) =>
+        `<button class="opt-btn" onclick="answerQuiz(${i}, this)">${o}</button>`
+      ).join('');
+
+      quizTimeLeft = 15;
+      const bar = document.getElementById('quizTimerBar');
+      bar.style.width = '100%';
+      bar.style.background = 'var(--emerald)';
+      quizTimer = setInterval(() => {
+        quizTimeLeft -= 0.25;
+        const pct = Math.max(0, (quizTimeLeft / 15) * 100);
+        bar.style.width = pct + '%';
+        if (pct < 35) bar.style.background = 'var(--rose)';
+        if (quizTimeLeft <= 0) {
+          clearInterval(quizTimer);
+          revealQuizAnswer(-1);
+        }
+      }, 250);
+    }
+
+    function answerQuiz(idx, btn) {
+      clearInterval(quizTimer);
+      revealQuizAnswer(idx);
+    }
+
+    function revealQuizAnswer(chosen) {
+      const item = quizPool[quizIdx];
+      const btns = document.querySelectorAll('#quizOptions .opt-btn');
+      btns.forEach((b, i) => {
+        b.disabled = true;
+        if (i === item.a) b.classList.add('correct');
+        else if (i === chosen) b.classList.add('wrong');
+      });
+      if (chosen === item.a) {
+        quizStreak++;
+        const earned = 10 + Math.min(quizStreak * 2, 10);
+        state.points += earned;
+        state.correctCount++;
+        beep(660, 'triangle', 0.16);
+        showToast(`إجابة صحيحة! +${earned} نقطة`);
+      } else {
+        quizStreak = 0;
+        beep(220, 'sawtooth', 0.2);
+      }
+      document.getElementById('quizStreak').textContent = quizStreak;
+      saveState();
+      document.getElementById('quizNextBtn').style.display = 'block';
+    }
+
+    function nextQuizQuestion() {
+      quizIdx++;
+      renderQuizQuestion();
+    }
+
+    // 2. RIDDLES
+    const riddlesData = [
+      { q: 'ما هو الشيء الذي كلما أخذت منه كبر، وكلما أضفت إليه صغر؟', hint: 'تراه في الأرض عند الحفر', opts: ['الحفرة', 'العمر', 'الظل', 'السحابة'], a: 0 },
+      { q: 'ما هو الشيء الذي يمشي بلا أرجل ويبكي بلا عيون؟', hint: 'يأتي في فصل الشتاء في السماء', opts: ['النهر', 'السحاب', 'الريح', 'القطار'], a: 1 },
+      { q: 'له أسنان كثيرة ولكنه لا يعض، فما هو؟', hint: 'نستخدمه لتسريح الشعر', opts: ['المنشار', 'المشط', 'المفتاح', 'التمساح'], a: 1 },
+      { q: 'ما هو الشيء الذي يكسر بمجرد أن تنطق باسمه؟', hint: 'يعني الهدوء التام', opts: ['الزجاج', 'الصمت', 'الوعد', 'السر'], a: 1 },
+      { q: 'ما هو الشيء الذي له رقبة وليس له رأس؟', hint: 'تضع فيها الماء أو العصير', opts: ['الزجاجة', 'القميص', 'الزرافة', 'الإبريق'], a: 0 },
+      { q: 'ما هو الشيء الذي يكتب ولا يقرأ؟', hint: 'تستخدمه في المدرسة والمكتب', opts: ['الكتاب', 'القلم', 'السبورة', 'الحاسوب'], a: 1 }
+    ];
+    let riddleIdx = 0;
+
+    function initRiddles() {
+      riddleIdx = Math.floor(Math.random() * riddlesData.length);
+      renderRiddle();
+    }
+
+    function renderRiddle() {
+      const r = riddlesData[riddleIdx];
+      document.getElementById('riddleText').textContent = r.q;
+      const hb = document.getElementById('riddleHintBox');
+      hb.style.display = 'none';
+      hb.textContent = 'تلميح: ' + r.hint;
+      document.getElementById('riddleNextBtn').style.display = 'none';
+      document.getElementById('riddleOptions').innerHTML = r.opts.map((o, i) =>
+        `<button class="opt-btn" onclick="checkRiddle(${i})">${o}</button>`
+      ).join('');
+    }
+
+    function showRiddleHint() {
+      document.getElementById('riddleHintBox').style.display = 'block';
+    }
+
+    function checkRiddle(i) {
+      const r = riddlesData[riddleIdx];
+      const btns = document.querySelectorAll('#riddleOptions .opt-btn');
+      btns.forEach((b, idx) => {
+        b.disabled = true;
+        if (idx === r.a) b.classList.add('correct');
+        else if (idx === i) b.classList.add('wrong');
+      });
+      if (i === r.a) {
+        state.points += 15;
+        state.correctCount++;
+        beep(740, 'triangle', 0.16);
+        showToast('أحسنت! +15 نقطة');
+        saveState();
+      } else {
+        beep(220, 'sawtooth', 0.2);
+      }
+      document.getElementById('riddleNextBtn').style.display = 'block';
+    }
+
+    function nextRiddle() {
+      riddleIdx = (riddleIdx + 1) % riddlesData.length;
+      renderRiddle();
+    }
+
+    // 3. MEMORY GAME
+    const memIcons = ['🚀', '🌍', '⚡', '🎯', '🦁', '💎', '🎨', '🏆'];
+    let memFlipped = [];
+    let memMatched = 0;
+    let memMoves = 0;
+    let memLock = false;
+
+    function initMemory() {
+      memFlipped = [];
+      memMatched = 0;
+      memMoves = 0;
+      memLock = false;
+      document.getElementById('memMoves').textContent = '0';
+      const deck = [...memIcons, ...memIcons].sort(() => Math.random() - 0.5);
+      const grid = document.getElementById('memoryGrid');
+      grid.innerHTML = deck.map((ico, idx) =>
+        `<div class="mem-card" data-ico="${ico}" onclick="flipCard(this)">❓</div>`
+      ).join('');
+    }
+
+    function flipCard(el) {
+      if (memLock || el.classList.contains('flipped') || el.classList.contains('matched')) return;
+      el.classList.add('flipped');
+      el.textContent = el.dataset.ico;
+      memFlipped.push(el);
+      if (memFlipped.length === 2) {
+        memMoves++;
+        document.getElementById('memMoves').textContent = memMoves;
+        const [a, b] = memFlipped;
+        if (a.dataset.ico === b.dataset.ico) {
+          a.classList.add('matched');
+          b.classList.add('matched');
+          memFlipped = [];
+          memMatched++;
+          beep(600, 'sine', 0.12);
+          if (memMatched === memIcons.length) {
+            const bonus = Math.max(15, 40 - memMoves);
+            state.points += bonus;
+            state.gamesPlayed++;
+            saveState();
+            showToast(`رائع! أنهيت الذاكرة +${bonus} نقطة`);
+          }
+        } else {
+          memLock = true;
+          setTimeout(() => {
+            a.classList.remove('flipped'); a.textContent = '❓';
+            b.classList.remove('flipped'); b.textContent = '❓';
+            memFlipped = [];
+            memLock = false;
+          }, 650);
+        }
+      }
+    }
+
+    // 4. STROOP COLOR SPEED
+    const stroopColors = [
+      { name: 'أحمر', hex: '#f43f5e' },
+      { name: 'أخضر', hex: '#10b981' },
+      { name: 'أزرق', hex: '#38bdf8' },
+      { name: 'أصفر', hex: '#f59e0b' }
+    ];
+    let stroopTimer = null;
+    let stroopTime = 30;
+    let stroopScore = 0;
+    let currentInkColor = null;
+
+    function startStroop() {
+      clearInterval(stroopTimer);
+      stroopTime = 30;
+      stroopScore = 0;
+      document.getElementById('stroopTime').textContent = stroopTime;
+      document.getElementById('stroopScore').textContent = stroopScore;
+      document.getElementById('stroopRestart').style.display = 'none';
+      nextStroopRound();
+      stroopTimer = setInterval(() => {
+        stroopTime--;
+        document.getElementById('stroopTime').textContent = stroopTime;
+        if (stroopTime <= 0) {
+          clearInterval(stroopTimer);
+          document.getElementById('stroopBtns').innerHTML = '';
+          document.getElementById('stroopWord').textContent = `انتهى الوقت! (${stroopScore} نقطة)`;
+          document.getElementById('stroopWord').style.color = '#f8fafc';
+          document.getElementById('stroopRestart').style.display = 'block';
+          if (stroopScore > 0) {
+            state.points += stroopScore;
+            state.gamesPlayed++;
+            saveState();
+          }
+        }
+      }, 1000);
+    }
+
+    function nextStroopRound() {
+      const wordObj = stroopColors[Math.floor(Math.random() * stroopColors.length)];
+      const inkObj = stroopColors[Math.floor(Math.random() * stroopColors.length)];
+      currentInkColor = inkObj.name;
+      const wEl = document.getElementById('stroopWord');
+      wEl.textContent = wordObj.name;
+      wEl.style.color = inkObj.hex;
+      document.getElementById('stroopBtns').innerHTML = stroopColors.map(c =>
+        `<button class="opt-btn" style="text-align:center;" onclick="pickStroop('${c.name}')">${c.name}</button>`
+      ).join('');
+    }
+
+    function pickStroop(name) {
+      if (stroopTime <= 0) return;
+      if (name === currentInkColor) {
+        stroopScore += 5;
+        beep(700, 'sine', 0.08);
+      } else {
+        stroopScore = Math.max(0, stroopScore - 3);
+        beep(200, 'sawtooth', 0.1);
+      }
+      document.getElementById('stroopScore').textContent = stroopScore;
+      nextStroopRound();
+    }
+
+    // DID YOU KNOW FACTS
+    const factsData = [
+      { id: 1, cat: 'فضاء', text: 'يوم واحد على كوكب الزهرة أطول من سنة كاملة على نفس الكوكب بسبب بطء دورانه حول محوره.' },
+      { id: 2, cat: 'طبيعة', text: 'العسل الطبيعي هو الغذاء الوحيد تقريباً الذي لا يفسد بمرور السنين إذا حُفظ في وعاء محكم الإغلاق.' },
+      { id: 3, cat: 'جسم الإنسان', text: 'يستهلك الدماغ البشري نحو 20% من إجمالي الطاقة والأكسجين في الجسم رغم أن وزنه لا يتجاوز 2% من وزن الجسم.' },
+      { id: 4, cat: 'حيوانات', text: 'بصمة أنف الكلب فريدة تماماً مثل بصمة إصبع الإنسان ويمكن استخدامها لتمييزه.' },
+      { id: 5, cat: 'تاريخ', text: 'تأسست جامعة القرويين في مدينة فاس المغربية عام 859م وتُعد أقدم جامعة مستمرة في العالم.' },
+      { id: 6, cat: 'علوم', text: 'ينتقل الصوت في الماء بسرعة تفوق سرعته في الهواء بأكثر من أربع مرات.' }
+    ];
+    let selectedFactCat = 'الكل';
+
+    function renderFacts() {
+      const cats = ['الكل', 'المفضلة', 'فضاء', 'طبيعة', 'جسم الإنسان', 'حيوانات', 'تاريخ', 'علوم'];
+      document.getElementById('factCats').innerHTML = cats.map(c =>
+        `<button class="chip ${c === selectedFactCat ? 'active' : ''}" onclick="selectedFactCat='${c}'; renderFacts();">${c}</button>`
+      ).join('');
+
+      let list = factsData;
+      if (selectedFactCat === 'المفضلة') list = factsData.filter(f => state.favFacts.includes(f.id));
+      else if (selectedFactCat !== 'الكل') list = factsData.filter(f => f.cat === selectedFactCat);
+
+      document.getElementById('factsList').innerHTML = list.length ? list.map(f => {
+        const isFav = state.favFacts.includes(f.id);
+        return `
+          <div class="fact-card">
+            <span class="fact-tag">${f.cat}</span>
+            <p class="fact-text">${f.text}</p>
+            <div class="fact-actions">
+              <button class="secondary-btn" onclick="toggleFav(${f.id})">${isFav ? '❤️ محفوظة' : '🤍 حفظ'}</button>
+              <button class="secondary-btn" onclick="copyFact('${f.text.replace(/'/g, "\'")}')">📋 نسخ</button>
+            </div>
+          </div>`;
+      }).join('') : '<p style="text-align:center; color:var(--muted);">لا توجد معلومات محفوظة في المفضلة بعد.</p>';
+    }
+
+    function toggleFav(id) {
+      if (state.favFacts.includes(id)) state.favFacts = state.favFacts.filter(x => x !== id);
+      else state.favFacts.push(id);
+      saveState();
+      renderFacts();
+    }
+
+    function copyFact(txt) {
+      navigator.clipboard?.writeText(txt);
+      showToast('تم نسخ المعلومة!');
+    }
+
+    // ACHIEVEMENTS
+    function renderProfile() {
+      const r = getRank(state.points);
+      document.getElementById('profileRank').textContent = `${r.title} (المستوى ${r.lvl})`;
+      const nextTarget = r.lvl === 1 ? 100 : r.lvl === 2 ? 250 : r.lvl === 3 ? 500 : 1000;
+      const pct = Math.min(100, Math.round((state.points / nextTarget) * 100));
+      document.getElementById('levelProgress').style.width = pct + '%';
+      document.getElementById('nextLevelHint').textContent = state.points >= 1000 ? 'وصلت إلى أعلى مستوى!' : `التقدم نحو ${nextTarget} نقطة (${pct}%)`;
+      document.getElementById('statCorrect').textContent = state.correctCount;
+      document.getElementById('statGames').textContent = state.gamesPlayed;
+      document.getElementById('statFavs').textContent = state.favFacts.length;
+
+      const badges = [
+        { icon: '🌟', title: 'البداية الذهبية', desc: 'اجمع أول 50 نقطة في الألعاب', ok: state.points >= 50 },
+        { icon: '🧠', title: 'عقل موسوعي', desc: 'أجب عن 10 أسئلة أو ألغاز بشكل صحيح', ok: state.correctCount >= 10 },
+        { icon: '🎮', title: 'لاعب محترف', desc: 'أكمل 3 جولات في الذاكرة أو سرعة البديهة', ok: state.gamesPlayed >= 3 },
+        { icon: '📚', title: 'عاشق المعرفة', desc: 'احفظ 3 معلومات في المفضلة', ok: state.favFacts.length >= 3 }
+      ];
+      document.getElementById('badgesList').innerHTML = badges.map(b => `
+        <div class="badge-item ${b.ok ? 'unlocked' : ''}">
+          <div class="badge-icon">${b.icon}</div>
+          <div>
+            <strong style="font-size:14px; display:block;">${b.title} ${b.ok ? '✅' : '🔒'}</strong>
+            <span style="font-size:12px; color:var(--muted);">${b.desc}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Register Service Worker
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+
+    updateHeader();
+  </script>
+</body>
+</html>
