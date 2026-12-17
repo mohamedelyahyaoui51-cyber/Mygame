@@ -1,0 +1,1885 @@
+{
+  "game": "عقول وألعاب",
+  "version": "1.2.0",
+  "total_questions": 100,
+  "challenges": [
+    {
+      "id": "speed_round",
+      "title": "تحدي السرعة",
+      "description": "أجب على أكبر عدد ممكن من الأسئلة قبل انتهاء الوقت.",
+      "type": "timed",
+      "duration_seconds": 60,
+      "points_per_correct": 15,
+      "time_bonus_per_second": 2,
+      "max_lives": null,
+      "reward_points": 50,
+      "unlocked": true
+    },
+    {
+      "id": "no_mistakes_streak",
+      "title": "سلسلة بلا أخطاء",
+      "description": "اختبر تركيزك؛ خطأ واحد ينهي الجولة.",
+      "type": "survival",
+      "duration_seconds": null,
+      "points_per_correct": 20,
+      "time_bonus_per_second": 0,
+      "max_lives": 1,
+      "reward_points": 75,
+      "unlocked": true
+    },
+    {
+      "id": "daily_challenge",
+      "title": "التحدي اليومي",
+      "description": "تحدٍ يومي بأسئلة مختارة ومكافأة إضافية عند الإكمال.",
+      "type": "daily",
+      "duration_seconds": 120,
+      "points_per_correct": 25,
+      "time_bonus_per_second": 1,
+      "max_lives": 3,
+      "reward_points": 100,
+      "unlocked": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_001",
+      "category": "ثقافة عامة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هي عاصمة المملكة المغربية؟",
+      "options": [
+        "الدار البيضاء",
+        "الرباط",
+        "مراكش",
+        "فاس"
+      ],
+      "correct_index": 1,
+      "explanation": "الرباط هي العاصمة الرسمية للمملكة المغربية."
+    },
+    {
+      "id": "q_002",
+      "category": "ثقافة عامة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "كم عدد أيام الأسبوع؟",
+      "options": [
+        "5 أيام",
+        "6 أيام",
+        "7 أيام",
+        "8 أيام"
+      ],
+      "correct_index": 2,
+      "explanation": "الأسبوع يتكون من 7 أيام."
+    },
+    {
+      "id": "q_003",
+      "category": "ثقافة عامة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هي اللغة الرسمية في فنلندا إلى جانب الفنلندية؟",
+      "options": [
+        "الدانماركية",
+        "السويدية",
+        "النرويجية",
+        "الألمانية"
+      ],
+      "correct_index": 1,
+      "explanation": "اللغتان الرسميتان في فنلندا هما الفنلندية والسويدية."
+    },
+    {
+      "id": "q_004",
+      "category": "ثقافة عامة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هو أكبر محيط في العالم؟",
+      "options": [
+        "المحيط الهندي",
+        "المحيط الأطلسي",
+        "المحيط الهادئ",
+        "المحيط المتجمد الشمالي"
+      ],
+      "correct_index": 2,
+      "explanation": "المحيط الهادئ هو أكبر وأعمق محيطات الأرض."
+    },
+    {
+      "id": "q_005",
+      "category": "ثقافة عامة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "كم يساوي حاصل ضرب 9 × 8؟",
+      "options": [
+        "72",
+        "81",
+        "64",
+        "69"
+      ],
+      "correct_index": 0,
+      "explanation": "9 × 8 يساوي 72."
+    },
+    {
+      "id": "q_006",
+      "category": "ثقافة عامة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو الكتاب المقدس عند المسلمين؟",
+      "options": [
+        "التوراة",
+        "الإنجيل",
+        "القرآن الكريم",
+        "الزبور"
+      ],
+      "correct_index": 2,
+      "explanation": "القرآن الكريم هو كتاب الإسلام المقدس."
+    },
+    {
+      "id": "q_007",
+      "category": "ثقافة عامة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي شهر ميلادي يأتي مباشرة بعد شهر سبتمبر؟",
+      "options": [
+        "أغسطس",
+        "أكتوبر",
+        "نوفمبر",
+        "ديسمبر"
+      ],
+      "correct_index": 1,
+      "explanation": "شهر أكتوبر هو الشهر العاشر ويلي شهر سبتمبر."
+    },
+    {
+      "id": "q_008",
+      "category": "ثقافة عامة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي العملة الرسمية في المملكة المتحدة؟",
+      "options": [
+        "اليورو",
+        "الدولار",
+        "الجنيه الإسترليني",
+        "الفرنك"
+      ],
+      "correct_index": 2,
+      "explanation": "العملة الرسمية في المملكة المتحدة هي الجنيه الإسترليني."
+    },
+    {
+      "id": "q_009",
+      "category": "ثقافة عامة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو الحيوان البري الأسرع على وجه الأرض؟",
+      "options": [
+        "الأسد",
+        "الفهد الصياد",
+        "الغزال",
+        "النمر"
+      ],
+      "correct_index": 1,
+      "explanation": "يصل الفهد الصياد إلى سرعات مرتفعة جداً لمسافات قصيرة."
+    },
+    {
+      "id": "q_010",
+      "category": "ثقافة عامة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "كم عدد ألوان قوس المطر التقليدية؟",
+      "options": [
+        "5 ألوان",
+        "6 ألوان",
+        "7 ألوان",
+        "8 ألوان"
+      ],
+      "correct_index": 2,
+      "explanation": "تُذكر ألوان قوس المطر تقليدياً بسبعة ألوان."
+    },
+    {
+      "id": "q_011",
+      "category": "ثقافة عامة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي أكثر لغة تحدثاً في العالم من حيث عدد المتحدثين الأصليين؟",
+      "options": [
+        "الإنجليزية",
+        "الإسبانية",
+        "الصينية الماندرين",
+        "العربية"
+      ],
+      "correct_index": 2,
+      "explanation": "تتصدر الصينية الماندرين من حيث عدد المتحدثين الأصليين."
+    },
+    {
+      "id": "q_012",
+      "category": "ثقافة عامة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "في أي قارة تقع دولة البرازيل؟",
+      "options": [
+        "أفريقيا",
+        "آسيا",
+        "أمريكا الجنوبية",
+        "أوروبا"
+      ],
+      "correct_index": 2,
+      "explanation": "تقع البرازيل في قارة أمريكا الجنوبية."
+    },
+    {
+      "id": "q_013",
+      "category": "ثقافة عامة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو اسم أطول نهر في العالم؟",
+      "options": [
+        "نهر الأمازون",
+        "نهر النيل",
+        "نهر المسيسيبي",
+        "نهر الدانوب"
+      ],
+      "correct_index": 1,
+      "explanation": "يُعد نهر النيل الأطول من حيث الطول الإجمالي وفق التصنيفات الشائعة."
+    },
+    {
+      "id": "q_014",
+      "category": "ثقافة عامة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "كم عدد عظام جسم الإنسان البالغ تقريباً؟",
+      "options": [
+        "156 عظمة",
+        "206 عظام",
+        "256 عظمة",
+        "306 عظام"
+      ],
+      "correct_index": 1,
+      "explanation": "يحتوي جسم الإنسان البالغ عادةً على 206 عظام."
+    },
+    {
+      "id": "q_015",
+      "category": "ثقافة عامة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو أصل كلمة «خوارزمية»؟",
+      "options": [
+        "عالم الفلك بطليموس",
+        "العالم محمد بن موسى الخوارزمي",
+        "عالم الرياضيات أرخميدس",
+        "المخترع نيكولا تسلا"
+      ],
+      "correct_index": 1,
+      "explanation": "سُمّيت الخوارزميات نسبةً إلى العالم المسلم الخوارزمي."
+    },
+    {
+      "id": "q_016",
+      "category": "ثقافة عامة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي دولة تُلقّب بأرض الشمس المشرقة؟",
+      "options": [
+        "كوريا الجنوبية",
+        "اليابان",
+        "تايلاند",
+        "فيتنام"
+      ],
+      "correct_index": 1,
+      "explanation": "تُعرف اليابان بلقب أرض الشمس المشرقة."
+    },
+    {
+      "id": "q_017",
+      "category": "ثقافة عامة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هو اللون الناتج عن مزج اللونين الأحمر والأصفر؟",
+      "options": [
+        "الأخضر",
+        "البرتقالي",
+        "البنفسجي",
+        "البني"
+      ],
+      "correct_index": 1,
+      "explanation": "مزج الأحمر مع الأصفر ينتج اللون البرتقالي."
+    },
+    {
+      "id": "q_018",
+      "category": "ثقافة عامة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "كم عدد أشهر السنة الميلادية؟",
+      "options": [
+        "10 أشهر",
+        "11 شهراً",
+        "12 شهراً",
+        "13 شهراً"
+      ],
+      "correct_index": 2,
+      "explanation": "السنة الميلادية تتكون من 12 شهراً."
+    },
+    {
+      "id": "q_019",
+      "category": "ثقافة عامة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي أصغر دولة في العالم من حيث المساحة؟",
+      "options": [
+        "موناكو",
+        "الفاتيكان",
+        "سان مارينو",
+        "ليختنشتاين"
+      ],
+      "correct_index": 1,
+      "explanation": "تُعد دولة الفاتيكان الأصغر مساحة في العالم."
+    },
+    {
+      "id": "q_020",
+      "category": "ثقافة عامة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو الغاز الأكثر وفرة في الغلاف الجوي للأرض؟",
+      "options": [
+        "الأكسجين",
+        "ثاني أكسيد الكربون",
+        "النيتروجين",
+        "الأرجون"
+      ],
+      "correct_index": 2,
+      "explanation": "يشكل النيتروجين نحو 78% من الغلاف الجوي للأرض."
+    },
+    {
+      "id": "q_021",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هو الكوكب الأقرب إلى الشمس؟",
+      "options": [
+        "الزهرة",
+        "عطارد",
+        "المريخ",
+        "المشتري"
+      ],
+      "correct_index": 1,
+      "explanation": "عطارد هو أقرب كوكب إلى الشمس في نظامنا الشمسي."
+    },
+    {
+      "id": "q_022",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هو الرمز الكيميائي للماء؟",
+      "options": [
+        "CO2",
+        "H2O",
+        "O2",
+        "NaCl"
+      ],
+      "correct_index": 1,
+      "explanation": "يتكون جزيء الماء من ذرتي هيدروجين وذرة أكسجين (H2O)."
+    },
+    {
+      "id": "q_023",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "أي عضو في جسم الإنسان يضخ الدم إلى جميع أنحاء الجسم؟",
+      "options": [
+        "الرئة",
+        "الكبد",
+        "القلب",
+        "المعدة"
+      ],
+      "correct_index": 2,
+      "explanation": "القلب هو العضلة المسؤولة عن ضخ الدم في الجسم."
+    },
+    {
+      "id": "q_024",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هو الجهاز الذي يقيس درجة الحرارة؟",
+      "options": [
+        "البارومتر",
+        "الترمومتر",
+        "البوصلة",
+        "السبيدومتر"
+      ],
+      "correct_index": 1,
+      "explanation": "يُستخدم الترمومتر لقياس درجة الحرارة."
+    },
+    {
+      "id": "q_025",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "كم عدد كواكب المجموعة الشمسية الرئيسية؟",
+      "options": [
+        "7 كواكب",
+        "8 كواكب",
+        "9 كواكب",
+        "10 كواكب"
+      ],
+      "correct_index": 1,
+      "explanation": "تضم المجموعة الشمسية 8 كواكب رئيسية."
+    },
+    {
+      "id": "q_026",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو العنصر الكيميائي الذي يمثله الرمز Fe؟",
+      "options": [
+        "الذهب",
+        "الحديد",
+        "الفضة",
+        "النحاس"
+      ],
+      "correct_index": 1,
+      "explanation": "الرمز Fe يمثل عنصر الحديد في الجدول الدوري."
+    },
+    {
+      "id": "q_027",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي جزء من النبات يقوم بعملية البناء الضوئي غالباً؟",
+      "options": [
+        "الجذور",
+        "الأوراق",
+        "الساق",
+        "البذور"
+      ],
+      "correct_index": 1,
+      "explanation": "تحتوي الأوراق على الكلوروفيل وتقوم بمعظم عملية البناء الضوئي."
+    },
+    {
+      "id": "q_028",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو أكبر كوكب في المجموعة الشمسية؟",
+      "options": [
+        "زحل",
+        "المشتري",
+        "أورانوس",
+        "نبتون"
+      ],
+      "correct_index": 1,
+      "explanation": "المشتري هو أكبر كواكب المجموعة الشمسية."
+    },
+    {
+      "id": "q_029",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ماذا تعني اختصاراً عبارة CPU في الحاسوب؟",
+      "options": [
+        "وحدة المعالجة المركزية",
+        "ذاكرة الوصول العشوائي",
+        "بطاقة الرسوميات",
+        "القرص الصلب"
+      ],
+      "correct_index": 0,
+      "explanation": "CPU هي اختصار لـ Central Processing Unit أي وحدة المعالجة المركزية."
+    },
+    {
+      "id": "q_030",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي فيتامين يُنتجه الجلد عند التعرض لأشعة الشمس؟",
+      "options": [
+        "فيتامين C",
+        "فيتامين D",
+        "فيتامين B12",
+        "فيتامين K"
+      ],
+      "correct_index": 1,
+      "explanation": "يساعد التعرض المعتدل للشمس الجسم على تصنيع فيتامين D."
+    },
+    {
+      "id": "q_031",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي وحدة قياس شدة التيار الكهربائي؟",
+      "options": [
+        "الفولت",
+        "الأمبير",
+        "الأوم",
+        "الواط"
+      ],
+      "correct_index": 1,
+      "explanation": "تُقاس شدة التيار الكهربائي بالأمبير."
+    },
+    {
+      "id": "q_032",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي كوكب يُعرف بالكوكب الأحمر؟",
+      "options": [
+        "المريخ",
+        "الزهرة",
+        "عطارد",
+        "زحل"
+      ],
+      "correct_index": 0,
+      "explanation": "يُعرف المريخ بالكوكب الأحمر بسبب أكاسيد الحديد على سطحه."
+    },
+    {
+      "id": "q_033",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي سرعة الضوء في الفراغ تقريباً؟",
+      "options": [
+        "300 ألف كم/ثانية",
+        "150 ألف كم/ثانية",
+        "30 ألف كم/ثانية",
+        "1 مليون كم/ثانية"
+      ],
+      "correct_index": 0,
+      "explanation": "تبلغ سرعة الضوء في الفراغ حوالي 300,000 كيلومتر في الثانية."
+    },
+    {
+      "id": "q_034",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو أصلب مادة طبيعية معروفة على الأرض؟",
+      "options": [
+        "الكوارتز",
+        "الألماس",
+        "الجرانيت",
+        "التيتانيوم"
+      ],
+      "correct_index": 1,
+      "explanation": "يُعد الألماس من أصلب المواد الطبيعية المعروفة."
+    },
+    {
+      "id": "q_035",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو الاسم العلمي لعملية تحوّل الماء من الحالة السائلة إلى الغازية؟",
+      "options": [
+        "التكثف",
+        "التبخر",
+        "التجمد",
+        "الترسب"
+      ],
+      "correct_index": 1,
+      "explanation": "التبخر هو تحول السائل إلى غاز."
+    },
+    {
+      "id": "q_036",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي نوع من الخلايا الدموية ينقل الأكسجين من الرئتين إلى أنسجة الجسم؟",
+      "options": [
+        "خلايا الدم البيضاء",
+        "خلايا الدم الحمراء",
+        "الصفائح الدموية",
+        "البلازما"
+      ],
+      "correct_index": 1,
+      "explanation": "تحمل خلايا الدم الحمراء الأكسجين بفضل الهيموغلوبين."
+    },
+    {
+      "id": "q_037",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هو المصدر الرئيسي للطاقة والضوء في نظامنا الشمسي؟",
+      "options": [
+        "القمر",
+        "الشمس",
+        "الأرض",
+        "المشتري"
+      ],
+      "correct_index": 1,
+      "explanation": "الشمس هي النجم المركزي ومصدر الطاقة الرئيسي للنظام الشمسي."
+    },
+    {
+      "id": "q_038",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي لغة الويب الأساسية لبناء هيكل الصفحات؟",
+      "options": [
+        "CSS",
+        "HTML",
+        "SQL",
+        "JSON"
+      ],
+      "correct_index": 1,
+      "explanation": "تُستخدم لغة HTML لبناء هيكل صفحات الويب."
+    },
+    {
+      "id": "q_039",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "كم عدد الكروموسومات الموجودة في الخلية الجسدية الطبيعية للإنسان؟",
+      "options": [
+        "23 كروموسوماً",
+        "44 كروموسوماً",
+        "46 كروموسوماً",
+        "48 كروموسوماً"
+      ],
+      "correct_index": 2,
+      "explanation": "تحتوي الخلية الجسدية الطبيعية للإنسان على 46 كروموسوماً (23 زوجاً)."
+    },
+    {
+      "id": "q_040",
+      "category": "علوم وتكنولوجيا",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو المعدن السائل في درجة حرارة الغرفة القياسية؟",
+      "options": [
+        "الزئبق",
+        "الألمنيوم",
+        "الرصاص",
+        "الزنك"
+      ],
+      "correct_index": 0,
+      "explanation": "الزئبق معدن يوجد في حالة سائلة في درجة حرارة الغرفة."
+    },
+    {
+      "id": "q_041",
+      "category": "رياضة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "كم عدد لاعبي فريق كرة القدم الأساسيين داخل الملعب؟",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correct_index": 2,
+      "explanation": "كل فريق في كرة القدم يبدأ بـ 11 لاعباً أساسياً."
+    },
+    {
+      "id": "q_042",
+      "category": "رياضة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "كم مدة الشوط الواحد في مباراة كرة القدم القياسية؟",
+      "options": [
+        "30 دقيقة",
+        "40 دقيقة",
+        "45 دقيقة",
+        "60 دقيقة"
+      ],
+      "correct_index": 2,
+      "explanation": "مدة كل شوط في كرة القدم القياسية 45 دقيقة."
+    },
+    {
+      "id": "q_043",
+      "category": "رياضة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "في أي رياضة يُستخدم مصطلح «الضربة القاضية»؟",
+      "options": [
+        "التنس",
+        "الملاكمة",
+        "السباحة",
+        "الجولف"
+      ],
+      "correct_index": 1,
+      "explanation": "تُعرف الضربة القاضية في رياضة الملاكمة."
+    },
+    {
+      "id": "q_044",
+      "category": "رياضة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "كم عدد حلقات شعار الألعاب الأولمبية؟",
+      "options": [
+        "4 حلقات",
+        "5 حلقات",
+        "6 حلقات",
+        "7 حلقات"
+      ],
+      "correct_index": 1,
+      "explanation": "يتكون شعار الأولمبياد من 5 حلقات متداخلة."
+    },
+    {
+      "id": "q_045",
+      "category": "رياضة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هو شكل كرة القدم التقليدية؟",
+      "options": [
+        "مكعب",
+        "كروي",
+        "بيضاوي",
+        "أسطواني"
+      ],
+      "correct_index": 1,
+      "explanation": "كرة القدم كروية الشكل."
+    },
+    {
+      "id": "q_046",
+      "category": "رياضة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "كم مرة تُقام بطولة كأس العالم لكرة القدم عادةً؟",
+      "options": [
+        "كل سنتين",
+        "كل 3 سنوات",
+        "كل 4 سنوات",
+        "كل 5 سنوات"
+      ],
+      "correct_index": 2,
+      "explanation": "تُقام بطولة كأس العالم لكرة القدم كل 4 سنوات."
+    },
+    {
+      "id": "q_047",
+      "category": "رياضة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "في أي رياضة يُستخدم المضرب والريشة الطائرة؟",
+      "options": [
+        "تنس الطاولة",
+        "كرة الريشة (بادمينتون)",
+        "الإسكواش",
+        "الهوكي"
+      ],
+      "correct_index": 1,
+      "explanation": "تُستخدم الريشة الطائرة والمضرب في رياضة البادمينتون."
+    },
+    {
+      "id": "q_048",
+      "category": "رياضة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "كم عدد اللاعبين الأساسيين في فريق كرة السلة داخل الملعب؟",
+      "options": [
+        "5 لاعبين",
+        "6 لاعبين",
+        "7 لاعبين",
+        "8 لاعبين"
+      ],
+      "correct_index": 0,
+      "explanation": "يشارك 5 لاعبين أساسيين من كل فريق في كرة السلة."
+    },
+    {
+      "id": "q_049",
+      "category": "رياضة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي المسافة التقريبية لسباق الماراثون الأولمبي؟",
+      "options": [
+        "21.1 كم",
+        "42.195 كم",
+        "50 كم",
+        "10 كم"
+      ],
+      "correct_index": 1,
+      "explanation": "المسافة الرسمية للماراثون هي 42.195 كيلومتراً."
+    },
+    {
+      "id": "q_050",
+      "category": "رياضة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي دولة فازت بأكبر عدد من ألقاب كأس العالم لكرة القدم؟",
+      "options": [
+        "ألمانيا",
+        "إيطاليا",
+        "البرازيل",
+        "الأرجنتين"
+      ],
+      "correct_index": 2,
+      "explanation": "تُعد البرازيل الأكثر تتويجاً بكأس العالم لكرة القدم."
+    },
+    {
+      "id": "q_051",
+      "category": "رياضة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "في رياضة التنس، ما القيمة الأولى للنقاط بعد الصفر؟",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "30"
+      ],
+      "correct_index": 1,
+      "explanation": "في التنس يكون ترتيب النقاط 0، ثم 15، ثم 30، ثم 40."
+    },
+    {
+      "id": "q_052",
+      "category": "رياضة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "كم عدد أشواط مباراة كرة الطائرة الفاصلة لرفع الكأس عادةً؟",
+      "options": [
+        "3 أشواط",
+        "4 أشواط",
+        "5 أشواط",
+        "6 أشواط"
+      ],
+      "correct_index": 0,
+      "explanation": "يفوز الفريق الذي يحسم 3 أشواط أولاً في نظام المجموعات الخماسية."
+    },
+    {
+      "id": "q_053",
+      "category": "رياضة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "في أي مدينة أُقيمت أول دورة ألعاب أولمبية حديثة عام 1896؟",
+      "options": [
+        "باريس",
+        "لندن",
+        "أثينا",
+        "روما"
+      ],
+      "correct_index": 2,
+      "explanation": "أُقيمت أول دورة ألعاب أولمبية حديثة في أثينا عام 1896."
+    },
+    {
+      "id": "q_054",
+      "category": "رياضة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "كم عدد اللاعبين في فريق كرة اليد داخل الملعب لكل فريق؟",
+      "options": [
+        "6 لاعبين",
+        "7 لاعبين",
+        "8 لاعبين",
+        "9 لاعبين"
+      ],
+      "correct_index": 1,
+      "explanation": "يتكون فريق كرة اليد داخل الملعب من 7 لاعبين (6 لاعبين وحارس مرمى)."
+    },
+    {
+      "id": "q_055",
+      "category": "رياضة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما اسم البطولة السنوية الشهيرة للتنس التي تُقام على ملاعب عشبية في لندن؟",
+      "options": [
+        "رولان غاروس",
+        "ويمبلدون",
+        "أمريكا المفتوحة",
+        "أستراليا المفتوحة"
+      ],
+      "correct_index": 1,
+      "explanation": "تُقام بطولة ويمبلدون على ملاعب عشبية في لندن."
+    },
+    {
+      "id": "q_056",
+      "category": "رياضة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "كم يبلغ طول حوض السباحة الأولمبي القياسي؟",
+      "options": [
+        "25 متراً",
+        "50 متراً",
+        "75 متراً",
+        "100 متراً"
+      ],
+      "correct_index": 1,
+      "explanation": "طول حوض السباحة الأولمبي القياسي 50 متراً."
+    },
+    {
+      "id": "q_057",
+      "category": "رياضة",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هو لون البطاقة التي تُشهر للاعب لطرده من ملعب كرة القدم؟",
+      "options": [
+        "الصفراء",
+        "الحمراء",
+        "الخضراء",
+        "الزرقاء"
+      ],
+      "correct_index": 1,
+      "explanation": "البطاقة الحمراء تعني طرد اللاعب من المباراة."
+    },
+    {
+      "id": "q_058",
+      "category": "رياضة",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "في أي رياضة يُستخدم مصطلح «الهدف الذهبي» أو «الضربة الحرة» بكثرة؟",
+      "options": [
+        "كرة القدم",
+        "السباحة",
+        "الجودو",
+        "الجمباز"
+      ],
+      "correct_index": 0,
+      "explanation": "ترتبط الركلات الحرة والبطاقات بكرة القدم بشكل أساسي."
+    },
+    {
+      "id": "q_059",
+      "category": "رياضة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو عدد النقاط التي تمنحها الرمية الثلاثية في كرة السلة؟",
+      "options": [
+        "نقطتان",
+        "3 نقاط",
+        "4 نقاط",
+        "5 نقاط"
+      ],
+      "correct_index": 1,
+      "explanation": "تُحتسب الرمية من خلف خط الثلاث نقاط بـ 3 نقاط."
+    },
+    {
+      "id": "q_060",
+      "category": "رياضة",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "في أي عام أُقيمت بطولة كأس العالم لكرة القدم في قطر؟",
+      "options": [
+        "2018",
+        "2022",
+        "2024",
+        "2026"
+      ],
+      "correct_index": 1,
+      "explanation": "أُقيمت كأس العالم في قطر عام 2022."
+    },
+    {
+      "id": "q_061",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هي عاصمة مصر؟",
+      "options": [
+        "الإسكندرية",
+        "القاهرة",
+        "الجيزة",
+        "الأقصر"
+      ],
+      "correct_index": 1,
+      "explanation": "القاهرة هي عاصمة جمهورية مصر العربية."
+    },
+    {
+      "id": "q_062",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هي أكبر قارة في العالم من حيث المساحة؟",
+      "options": [
+        "أفريقيا",
+        "أوروبا",
+        "آسيا",
+        "أمريكا الشمالية"
+      ],
+      "correct_index": 2,
+      "explanation": "آسيا هي أكبر قارات العالم مساحةً وسكاناً."
+    },
+    {
+      "id": "q_063",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "أي بحر يقع شمال المغرب ويفصله عن إسبانيا؟",
+      "options": [
+        "البحر الأحمر",
+        "البحر الأبيض المتوسط",
+        "البحر الأسود",
+        "بحر قزوين"
+      ],
+      "correct_index": 1,
+      "explanation": "يحد المغرب من الشمال البحر الأبيض المتوسط."
+    },
+    {
+      "id": "q_064",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هي عاصمة فرنسا؟",
+      "options": [
+        "ليون",
+        "مارسيليا",
+        "باريس",
+        "نيس"
+      ],
+      "correct_index": 2,
+      "explanation": "باريس هي عاصمة فرنسا."
+    },
+    {
+      "id": "q_065",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هي أكبر صحراء حارة في العالم؟",
+      "options": [
+        "صحراء جوبي",
+        "الصحراء الكبرى",
+        "صحراء كالاهاري",
+        "صحراء أتاكاما"
+      ],
+      "correct_index": 1,
+      "explanation": "الصحراء الكبرى في شمال أفريقيا هي أكبر صحراء حارة في العالم."
+    },
+    {
+      "id": "q_066",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي عاصمة المملكة العربية السعودية؟",
+      "options": [
+        "جدة",
+        "الرياض",
+        "مكة المكرمة",
+        "الدمام"
+      ],
+      "correct_index": 1,
+      "explanation": "الرياض هي عاصمة المملكة العربية السعودية."
+    },
+    {
+      "id": "q_067",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي مضيق يفصل بين آسيا وأوروبا في تركيا؟",
+      "options": [
+        "مضيق هرمز",
+        "مضيق البوسفور",
+        "مضيق جبل طارق",
+        "مضيق باب المندب"
+      ],
+      "correct_index": 1,
+      "explanation": "يفصل مضيق البوسفور بين الجانبين الآسيوي والأوروبي في إسطنبول."
+    },
+    {
+      "id": "q_068",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي الدولة التي تضم الأهرامات الشهيرة في الجيزة؟",
+      "options": [
+        "العراق",
+        "مصر",
+        "الأردن",
+        "تونس"
+      ],
+      "correct_index": 1,
+      "explanation": "تقع أهرامات الجيزة في مصر."
+    },
+    {
+      "id": "q_069",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي عاصمة إسبانيا؟",
+      "options": [
+        "برشلونة",
+        "مدريد",
+        "إشبيلية",
+        "فالنسيا"
+      ],
+      "correct_index": 1,
+      "explanation": "مدريد هي عاصمة إسبانيا."
+    },
+    {
+      "id": "q_070",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي قارة تُعرف أيضاً بالقارة القطبية الجنوبية؟",
+      "options": [
+        "أوقيانوسيا",
+        "أنتاركتيكا",
+        "أوروبا",
+        "أمريكا الجنوبية"
+      ],
+      "correct_index": 1,
+      "explanation": "أنتاركتيكا هي القارة القطبية الجنوبية."
+    },
+    {
+      "id": "q_071",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي عاصمة إيطاليا؟",
+      "options": [
+        "ميلانو",
+        "روما",
+        "البندقية",
+        "نابولي"
+      ],
+      "correct_index": 1,
+      "explanation": "روما هي عاصمة إيطاليا."
+    },
+    {
+      "id": "q_072",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي دولة عربية تطل على المحيط الأطلسي والبحر المتوسط معاً؟",
+      "options": [
+        "قطر",
+        "المغرب",
+        "عُمان",
+        "الكويت"
+      ],
+      "correct_index": 1,
+      "explanation": "يطل المغرب على كل من البحر الأبيض المتوسط والمحيط الأطلسي."
+    },
+    {
+      "id": "q_073",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "في أي قرن بدأت الثورة الصناعية في أوروبا غالباً؟",
+      "options": [
+        "القرن الخامس عشر",
+        "القرن الثامن عشر",
+        "القرن الحادي والعشرين",
+        "القرن العاشر"
+      ],
+      "correct_index": 1,
+      "explanation": "بدأت الثورة الصناعية في بريطانيا وأوروبا خلال القرن الثامن عشر."
+    },
+    {
+      "id": "q_074",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي أعمق نقطة بحرية معروفة على سطح الأرض؟",
+      "options": [
+        "خندق جاوة",
+        "خندق ماريانا",
+        "خندق بورتوريكو",
+        "خندق تونغا"
+      ],
+      "correct_index": 1,
+      "explanation": "يُعد خندق ماريانا في المحيط الهادئ أعمق نقطة بحرية معروفة."
+    },
+    {
+      "id": "q_075",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي عاصمة فنلندا؟",
+      "options": [
+        "توركو",
+        "تامبيري",
+        "هلسنكي",
+        "أولو"
+      ],
+      "correct_index": 2,
+      "explanation": "هلسنكي هي عاصمة فنلندا."
+    },
+    {
+      "id": "q_076",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي مدينة تاريخية في المغرب تُعرف بلقب «المدينة الزرقاء»؟",
+      "options": [
+        "طنجة",
+        "شفشاون",
+        "مكناس",
+        "الصويرة"
+      ],
+      "correct_index": 1,
+      "explanation": "تُعرف مدينة شفشاون المغربية بلقب المدينة الزرقاء."
+    },
+    {
+      "id": "q_077",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هي عاصمة ألمانيا؟",
+      "options": [
+        "ميونخ",
+        "هامبورغ",
+        "برلين",
+        "فرانكفورت"
+      ],
+      "correct_index": 2,
+      "explanation": "برلين هي عاصمة ألمانيا."
+    },
+    {
+      "id": "q_078",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو البحر الذي يقع شرق شبه الجزيرة العربية؟",
+      "options": [
+        "البحر الأحمر",
+        "الخليج العربي",
+        "البحر الأبيض المتوسط",
+        "بحر العرب"
+      ],
+      "correct_index": 1,
+      "explanation": "يقع الخليج العربي شرق شبه الجزيرة العربية."
+    },
+    {
+      "id": "q_079",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هي الدولة التي تُعرف قديماً باسم «بلاد الرافدين»؟",
+      "options": [
+        "سوريا",
+        "العراق",
+        "لبنان",
+        "مصر"
+      ],
+      "correct_index": 1,
+      "explanation": "تُعرف منطقة دجلة والفرات تاريخياً ببلاد الرافدين في العراق."
+    },
+    {
+      "id": "q_080",
+      "category": "جغرافيا وتاريخ",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أي قناة بحرية تربط البحر الأبيض المتوسط بالبحر الأحمر؟",
+      "options": [
+        "قناة بنما",
+        "قناة السويس",
+        "قناة كييل",
+        "قناة كورينث"
+      ],
+      "correct_index": 1,
+      "explanation": "تربط قناة السويس بين البحر الأبيض المتوسط والبحر الأحمر."
+    },
+    {
+      "id": "q_081",
+      "category": "ألغاز ومنطق",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما الشيء الذي يمشي بلا أرجل ويبكي بلا عيون؟",
+      "options": [
+        "الساعة",
+        "السحاب",
+        "الريح",
+        "القطار"
+      ],
+      "correct_index": 1,
+      "explanation": "السحاب يتحرك في السماء ويهطل منه المطر."
+    },
+    {
+      "id": "q_082",
+      "category": "ألغاز ومنطق",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما الشيء الذي كلما زاد نقص؟",
+      "options": [
+        "العمر",
+        "الماء",
+        "النور",
+        "الصوت"
+      ],
+      "correct_index": 0,
+      "explanation": "كلما مرّ الوقت زاد عمر الإنسان ونقص عمره المتبقي."
+    },
+    {
+      "id": "q_083",
+      "category": "ألغاز ومنطق",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "إذا كان لديك 10 تفاحات وأخذت منها 4، فكم تفاحة معك؟",
+      "options": [
+        "6 تفاحات",
+        "4 تفاحات",
+        "10 تفاحات",
+        "14 تفاحة"
+      ],
+      "correct_index": 1,
+      "explanation": "معك 4 تفاحات لأنك أنت من أخذتها."
+    },
+    {
+      "id": "q_084",
+      "category": "ألغاز ومنطق",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هو الرقم الذي يأتي بعد 19 مباشرة؟",
+      "options": [
+        "18",
+        "20",
+        "21",
+        "29"
+      ],
+      "correct_index": 1,
+      "explanation": "الرقم التالي للعدد 19 هو 20."
+    },
+    {
+      "id": "q_085",
+      "category": "ألغاز ومنطق",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما الشيء الذي له أسنان ولا يعض؟",
+      "options": [
+        "المنشار",
+        "المشط",
+        "المفتاح",
+        "الترس"
+      ],
+      "correct_index": 1,
+      "explanation": "المشط له أسنان لتسريح الشعر ولا يعض."
+    },
+    {
+      "id": "q_086",
+      "category": "ألغاز ومنطق",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو العدد التالي في المتسلسلة: 2، 4، 8، 16، ...؟",
+      "options": [
+        "20",
+        "24",
+        "32",
+        "64"
+      ],
+      "correct_index": 2,
+      "explanation": "كل رقم يُضرب في 2 للحصول على الرقم التالي (16 × 2 = 32)."
+    },
+    {
+      "id": "q_087",
+      "category": "ألغاز ومنطق",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما الشيء الذي يدخل الماء ولا يبتل؟",
+      "options": [
+        "السمك",
+        "الظل",
+        "القارب",
+        "الضوء"
+      ],
+      "correct_index": 1,
+      "explanation": "الظل يظهر على الماء ولا يبتل."
+    },
+    {
+      "id": "q_088",
+      "category": "ألغاز ومنطق",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "أب لديه 5 أبناء: الأول أحمد، والثاني محمود، والثالث خالد، والرابع كريم؛ فما اسم الخامس؟",
+      "options": [
+        "سعيد",
+        "يوسف",
+        "نفس اسم السائل/المذكور في السؤال",
+        "طارق"
+      ],
+      "correct_index": 2,
+      "explanation": "الابن الخامس هو الشخص الذي يقرأ أو يُسأل اللغز (أو حسب صياغة اللغز الكلاسيكي)."
+    },
+    {
+      "id": "q_089",
+      "category": "ألغاز ومنطق",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو العدد الذي إذا أضفت إليه 15 أصبح الناتج 40؟",
+      "options": [
+        "20",
+        "25",
+        "30",
+        "35"
+      ],
+      "correct_index": 1,
+      "explanation": "25 + 15 = 40."
+    },
+    {
+      "id": "q_090",
+      "category": "ألغاز ومنطق",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما الشيء الذي يكتب ولا يقرأ؟",
+      "options": [
+        "الكتاب",
+        "القلم",
+        "الدفتر",
+        "السبورة"
+      ],
+      "correct_index": 1,
+      "explanation": "القلم يُستخدم للكتابة ولا يقرأ."
+    },
+    {
+      "id": "q_091",
+      "category": "ألغاز ومنطق",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "شهر ميلادي يحتوي على 28 يوماً على الأقل؟",
+      "options": [
+        "فبراير فقط",
+        "جميع الأشهر",
+        "أبريل فقط",
+        "ديسمبر فقط"
+      ],
+      "correct_index": 1,
+      "explanation": "جميع الأشهر الميلادية تحتوي على 28 يوماً على الأقل."
+    },
+    {
+      "id": "q_092",
+      "category": "ألغاز ومنطق",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو العدد التالي في النمط: 5، 10، 20، 40، ...؟",
+      "options": [
+        "50",
+        "60",
+        "80",
+        "100"
+      ],
+      "correct_index": 2,
+      "explanation": "يُضاعف العدد في كل خطوة (40 × 2 = 80)."
+    },
+    {
+      "id": "q_093",
+      "category": "ألغاز ومنطق",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو الشيء الذي يبدأ بحرف «ك» وينتهي بحرف «ب» وله 4 حروف؟",
+      "options": [
+        "كتاب",
+        "كوكب",
+        "كلاب",
+        "كعب"
+      ],
+      "correct_index": 0,
+      "explanation": "كلمة «كتاب» تبدأ بالكاف وتنتهي بالباء وتتكوّن من 4 أحرف."
+    },
+    {
+      "id": "q_094",
+      "category": "ألغاز ومنطق",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "إذا كان هناك 3 صناديق، في واحد تفاح وفي الثاني برتقال وفي الثالث مختلط، وكل ملصق خاطئ؛ كيف تعرف محتوى صندوق واحد بسحب حبة واحدة؟",
+      "options": [
+        "تفتح الصندوق المكتوب عليه تفاح",
+        "تسحب من الصندوق المكتوب عليه «مختلط»",
+        "تفتح الصندوق المكتوب عليه برتقال",
+        "لا يمكن معرفة ذلك"
+      ],
+      "correct_index": 1,
+      "explanation": "بما أن ملصق «مختلط» خاطئ، فهو يحتوي على نوع واحد فقط، ومنه تحدد بقية الصناديق منطقياً."
+    },
+    {
+      "id": "q_095",
+      "category": "ألغاز ومنطق",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو العدد الذي يساوي ضعف مجموع أرقامه: 18 أم 24 أم 36 أم 42؟",
+      "options": [
+        "18",
+        "24",
+        "36",
+        "42"
+      ],
+      "correct_index": 0,
+      "explanation": "مجموع أرقام 18 هو 1 + 8 = 9، وضعفه 18."
+    },
+    {
+      "id": "q_096",
+      "category": "ألغاز ومنطق",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما الشيء الذي يتكلم بكل لغات العالم؟",
+      "options": [
+        "الكتاب",
+        "الصدى",
+        "الإنترنت",
+        "الراديو"
+      ],
+      "correct_index": 1,
+      "explanation": "الصدى يعيد الصوت بأي لغة كانت."
+    },
+    {
+      "id": "q_097",
+      "category": "ألغاز ومنطق",
+      "difficulty": "easy",
+      "challenge_tags": [
+        "speed_round",
+        "daily_challenge"
+      ],
+      "question": "ما هو اليوم الذي يأتي بعد يوم الجمعة؟",
+      "options": [
+        "الخميس",
+        "السبت",
+        "الأحد",
+        "الاثنين"
+      ],
+      "correct_index": 1,
+      "explanation": "يوم السبت يأتي مباشرة بعد يوم الجمعة."
+    },
+    {
+      "id": "q_098",
+      "category": "ألغاز ومنطق",
+      "difficulty": "medium",
+      "challenge_tags": [
+        "speed_round",
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "كم ربعاً يوجد في الكيلوغرام الواحد؟",
+      "options": [
+        "ربعان",
+        "3 أرباع",
+        "4 أرباع",
+        "5 أرباع"
+      ],
+      "correct_index": 2,
+      "explanation": "الواحد الكامل يساوي 4 أرباع."
+    },
+    {
+      "id": "q_099",
+      "category": "ألغاز ومنطق",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "إذا كان 5 عمال ينهون عملاً في 5 ساعات، فكم ساعة يحتاج 5 عمال لإنهاء نفس العمل؟",
+      "options": [
+        "1 ساعة",
+        "5 ساعات",
+        "10 ساعات",
+        "25 ساعة"
+      ],
+      "correct_index": 1,
+      "explanation": "طالما عدد العمال وحجم العمل ثابتان (5 عمال لنفس العمل)، يبقى الوقت 5 ساعات."
+    },
+    {
+      "id": "q_100",
+      "category": "ألغاز ومنطق",
+      "difficulty": "hard",
+      "challenge_tags": [
+        "no_mistakes_streak",
+        "daily_challenge"
+      ],
+      "question": "ما هو العدد المفقود في السلسلة: 1، 4، 9، 16، 25، ...؟",
+      "options": [
+        "30",
+        "35",
+        "36",
+        "49"
+      ],
+      "correct_index": 2,
+      "explanation": "هذه مربعات الأعداد الطبيعية (1²، 2²، 3²، 4²، 5²، 6² = 36)."
+    }
+  ]
+}
