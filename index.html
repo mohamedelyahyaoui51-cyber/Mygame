@@ -849,6 +849,41 @@
     }
 
     updateHeader();
+    let gameData = {
+  challenges: [],
+  questions: []
+};
+
+async function loadGameQuestions() {
+  try {
+    const response = await fetch("./questions-100-v2.json", { cache: "no-store" });
+    if (!response.ok) {
+      throw new Error("تعذر تحميل ملف الأسئلة");
+    }
+    const data = await response.json();
+    gameData.challenges = Array.isArray(data.challenges) ? data.challenges : [];
+    gameData.questions = Array.isArray(data.questions) ? data.questions : [];
+    console.log("تم تحميل الأسئلة بنجاح:", gameData.questions.length);
+    return gameData;
+  } catch (error) {
+    console.error("خطأ في تحميل questions-100-v2.json:", error);
+    return gameData;
+  }
+}
+
+function getFilteredQuestions({ challengeId = null, category = null } = {}) {
+  return gameData.questions.filter((q) => {
+    const matchChallenge =
+      !challengeId ||
+      (Array.isArray(q.challenge_tags) && q.challenge_tags.includes(challengeId));
+    const matchCategory = !category || q.category === category;
+    return matchChallenge && matchCategory;
+  });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  loadGameQuestions();
+});
   </script>
 </body>
 </html>
